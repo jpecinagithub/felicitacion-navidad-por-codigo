@@ -1,10 +1,10 @@
-# Felicitación de Navidad — vídeo por código
+# Vídeo por código — Navidad y La llave del faro
 
-Web app autocontenida que reproduce felicitaciones navideñas de **30 segundos
-generadas por código** (Canvas 2D, funciones deterministas de dibujo según el
-tiempo), sin archivos de imagen, vídeo ni audio. Hay **dos templates
-elegibles** en la propia página, y las cuatro caras subidas se comparten entre
-ambos.
+Web app autocontenida que reproduce vídeos **generados por código** (Canvas
+2D, funciones deterministas de dibujo según el tiempo), sin archivos de
+imagen, vídeo ni audio. Hay **tres templates elegibles** en la propia página,
+y las cuatro caras subidas se comparten entre todos: dos felicitaciones
+navideñas de 30 segundos y una aventura ciclista de 60.
 
 ## Template 1 · La estrella de Navidad
 
@@ -45,12 +45,43 @@ Música rápida sintetizada (campanas con bajo rítmico, melodía original,
 apagada por defecto) con pitidos de cuenta atrás y efectos de derrape,
 choque y llegada sincronizados cuando la música está activada.
 
+## Template 3 · La llave del faro
+
+Aventura de **60 segundos** con lenguaje cinematográfico: tabla de 18 planos
+con cámara en movimiento y parallax multiplane, fondos pintados por capas
+(planchas precalculadas con pinceles sembrados), personajes ciclistas
+articulados con pedaleo real, una luz declarada por plano, grade de color y
+grano de película, subtítulos de diálogo y sonido diseñado sobre una única
+tabla de cues. Cuatro amigos —Lúa (amarillo/bici roja), Marco (verde/azul),
+Nerea (coral/turquesa) y Bruno (morado/naranja)— deben llevar la gran llave
+de latón al faro antes de que oscurezca:
+
+1. **0–10 s · La misión** — plaza mediterránea a la hora dorada, fuente, mapa
+   y llave; salida en fila.
+2. **10–20 s · La cadena** — sendero de acantilados; a Bruno se le sale la
+   cadena y Lúa la repara.
+3. **20–30 s · El puente** — tablones y cuerdas sobre la garganta del río;
+   Bruno cruza guiado por el faro de Lúa.
+4. **30–40 s · El árbol caído** — bosque en penumbra con luciérnagas; las
+   bicis pasan por encima entre todos.
+5. **40–50 s · La cuesta** — hora azul, faros de bicicleta en cadena y Marco
+   empujando a Bruno.
+6. **50–60 s · Cuatro dinamos** — la llave gira, pedalean en los soportes y
+   el haz del faro barre el mar; el barco responde a salvo.
+
+La paleta evoluciona con la cuenta atrás del sol: dorado, naranja, verde
+azulado, índigo y noche con el haz cálido. Música de aventura sintetizada
+con motivo de cuatro notas y efectos (timbres, cadena, tablones, río,
+dinamos, bocina) sincronizados; apagada por defecto. Los subtítulos se
+pueden mostrar u ocultar con el botón **Subtítulos**.
+
 ## Cómo elegir template
 
-Con las dos tarjetas de la parte superior de la página: «1 · La estrella de
-Navidad» y «2 · Carrera de trineos». Cambiar de template reinicia la
-secuencia sin perder las caras subidas. También por URL:
-`index.html?template=2` abre directamente la carrera.
+Con las tres tarjetas de la parte superior de la página: «1 · La estrella de
+Navidad», «2 · Carrera de trineos» y «3 · La llave del faro». Cambiar de
+template reinicia la secuencia sin perder las caras subidas, y la barra de
+tiempo se adapta a la duración (30 o 60 segundos). También por URL:
+`index.html?template=3` abre directamente la aventura.
 
 ## Cómo abrirlo
 
@@ -62,14 +93,15 @@ No tiene dependencias externas: ni CDN ni fuentes remotas.
 
 ## Cómo subir las caras
 
-En la propia página, cada «Personaje 1–4» tiene un botón **Subir cara** para
-elegir un JPG o PNG. La cara no se modifica: solo se encuadra en un óvalo para
-montarla como cabeza del personaje, en los dos templates. Sin foto, se dibuja
+En la propia página, cada personaje —1 · Lúa, 2 · Marco, 3 · Nerea y
+4 · Bruno— tiene un botón **Subir cara** para elegir un JPG o PNG. La cara
+no se modifica: solo se encuadra en un óvalo para montarla como cabeza del
+personaje, en los tres templates. Sin foto, se dibuja
 una cara por código. Botón **Quitar** para volver a la cara dibujada.
 
 Controles comunes: reproducir/pausar, reiniciar, barra de tiempo, etiqueta de
 escena/fase, pantalla completa y música sintetizada (apagada por defecto).
-Con `?t=SEGUNDOS` en la URL (p. ej. `index.html?template=2&t=14`) la página
+Con `?t=SEGUNDOS` en la URL (p. ej. `index.html?template=3&t=25`) la página
 se abre pausada en ese instante del template elegido.
 
 ## Privacidad
